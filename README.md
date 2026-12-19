@@ -1,8 +1,20 @@
 # Rate limit for Fyuhls
 
-A free plugin for [Fyuhls](https://github.com/softerfish/fyuhls), the file hosting script. It limits how many pages a visitor can open per minute and per hour, and shows a short browser check while bots flood your site. Real search engines are let through.
+Stops bots and scrapers from racing through your [Fyuhls](https://github.com/softerfish/fyuhls) site. This free plugin limits how many pages a visitor can open per minute and per hour, and shows a short browser check when bots flood the site. Real search engines are let through.
 
-Fyuhls has its own limits for logins, sign-ups, forms, the API, and how much a visitor can upload or download. It does not limit how often somebody simply opens a page: the home page, the file page (`/file/...`), the FAQ, the plans, or a member's folders. Those are the pages that scrapers and bots open by the thousand, and this plugin covers them.
+## Why you need it
+
+A bot that collects your file links never logs in and never sends a form. It just opens one page after another, as fast as your server can answer. Fyuhls has nothing that stops this.
+
+The limits that come with Fyuhls do a different job: they protect against guessed passwords and spam.
+
+| | Fyuhls itself | This plugin |
+|---|---|---|
+| **Protects against** | Guessed passwords, form spam, too many uploads or downloads | Scrapers and floods of bots |
+| **Counts** | Actions, such as login attempts and sent forms | Every page a visitor opens |
+| **Over the limit** | That one action is refused | The visitor has to wait before opening more pages |
+
+You need both, and they work side by side.
 
 ![The settings page](screenshots/settings.png)
 
