@@ -2,7 +2,7 @@
 
 A free plugin for [Fyuhls](https://github.com/softerfish/fyuhls), the file hosting script. It limits how many pages a visitor can open per minute and per hour, and shows a short browser check while bots flood your site. Real search engines are let through.
 
-Fyuhls already limits logins, uploads, downloads and the API. This plugin covers the pages in between, which scrapers and bots open by the thousand.
+Fyuhls has its own limits for logins, sign-ups, forms, the API, and how much a visitor can upload or download. It does not limit how often somebody simply opens a page: the home page, the file page (`/file/...`), the FAQ, the plans, or a member's folders. Those are the pages that scrapers and bots open by the thousand, and this plugin covers them.
 
 ![The settings page](screenshots/settings.png)
 
