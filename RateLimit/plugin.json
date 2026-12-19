@@ -1,0 +1,6 @@
+{
+    "name": "Rate limit",
+    "version": "1.0.0",
+    "description": "Limits page requests per minute and hour, and shows a short browser check while bots flood the site. Real search engines are let through.",
+    "author": "ForumForge"
+}
